@@ -89,3 +89,8 @@ python code/figure.py results figures/shift
 
 `--fmt multi` is the prompt layout of the released training data. `slurm/worker.sh` is an example for running many workers at
 once. `results/episodes.csv.gz` holds every episode: outcome, reason and full action sequence.
+
+## Licence
+
+MIT, for the code and results in this repository. The simulator, models and data that `setup.sh` downloads belong to their
+authors and are not covered.

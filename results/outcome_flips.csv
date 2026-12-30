@@ -1,0 +1,5 @@
+model,subset,n,flipped_x5_pct,flipped_x20_pct,flipped_d5_pct,flipped_x10_pct,flipped_d10_pct,flipped_x15_pct,same_outcome_in_all_pct
+Qwen3-0.6B,all,998,13.1263,11.4228,13.9279,12.8257,14.7295,13.9279,67.4349
+Qwen3-0.6B,teacher_solvable,946,13.0021,10.7822,13.6364,12.2622,14.7992,14.1649,68.1818
+Qwen3-4B,all,998,10.02,8.9178,12.9259,11.7234,11.8236,11.1222,72.4449
+Qwen3-4B,teacher_solvable,946,10.0423,8.6681,12.2622,11.3108,11.8393,10.7822,72.9387
